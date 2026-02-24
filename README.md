@@ -18,12 +18,15 @@
 L'outil est lancé en mode passif. L'interception est désactivée pour permettre la validation initiale de la connectivité sans bloquer les services système d'Android.
 
 <img width="933" height="700" alt="Capture d&#39;écran 2026-02-21 225115" src="https://github.com/user-attachments/assets/21038a7d-bb18-4e59-8e5a-d080be16121c" />
+
 *Figure 1 : Lancement de Burp Suite.*
 
 <img width="943" height="704" alt="Capture d&#39;écran 2026-02-21 225218" src="https://github.com/user-attachments/assets/ea41f0cd-1ffb-4306-941c-39afa3aefc74" />
+
 *Figure 2 : Lancement un projet dans Burp Suite.*
 
 <img width="1919" height="1022" alt="Capture d&#39;écran 2026-02-21 225305" src="https://github.com/user-attachments/assets/52179eb1-f12d-41a8-b4f5-43c00afb2bc8" />
+
 *Figure 3 : Interface de Burp Suite montrant l'onglet Proxy avec l'état "Intercept is off".*
 
 
@@ -31,6 +34,7 @@ L'outil est lancé en mode passif. L'interception est désactivée pour permettr
 Le listener est configuré pour écouter sur toutes les interfaces réseau afin d'être visible par l'interface virtuelle de l'émulateur.
 
 <img width="1462" height="924" alt="Capture d&#39;écran 2026-02-21 230357" src="https://github.com/user-attachments/assets/5a09d676-73c8-4e2f-a42b-4179a038f9b5" />
+
 *Figure 4 : Paramétrage de l'interface d'écoute de Burp Suite.*
 
 <img width="823" height="545" alt="Capture d&#39;écran 2026-02-21 233053" src="https://github.com/user-attachments/assets/3930497f-fa83-4089-810b-a7e2da39ffa3" />
@@ -60,14 +64,17 @@ Validation de la chaîne de capture en naviguant sur une page non sécurisée.
 
 <img width="372" src="https://github.com/user-attachments/assets/7fe20fb9-796a-4001-b85c-06f356475453" />
 <br>
+
 *Figure 9 : Lancement de navigateur pour test.*
 <br><br>
 
 <img width="367" src="https://github.com/user-attachments/assets/3931116c-435a-4e10-a94e-944db4f9d091" />
 <br>
+
 *Figure 10 : Test de connectivité via le navigateur Chrome.*
 
 <img width="1919" height="692" alt="Capture d&#39;écran 2026-02-24 172514" src="https://github.com/user-attachments/assets/1f2be233-1247-4984-8926-4aefc61279c0" />
+
 *Figure 11 : Validation de l'interception et analyse du flux de données.*
 
 ### Étape 6 — Lire une requête comme un analyste (sans modification)
